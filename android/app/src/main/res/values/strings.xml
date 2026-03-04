@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">InquilinosApp</string>
+    <string name="title_activity_main">InquilinosApp</string>
+    <string name="package_name">com.jldsys.InquiApp</string>
+    <string name="custom_url_scheme">com.jldsys.InquiApp</string>
+</resources>
